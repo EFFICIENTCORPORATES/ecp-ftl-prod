@@ -542,7 +542,7 @@ sorting oprtions (Feel free to give your feedbacks on efficientcorporates.info@g
 
 **3.4.1** Encrypting the pdf files with the default Password
 
-In the below code, we have given only provided the path of the file, so the default password ie. Password@1 will be the password.
+In the below code, we have given only provided the path of the file, so the built-in default password is used (see the code; do not rely on it for real files).
 
 The pdf file will get encrypted with this password and saved as a new file.
 
@@ -556,14 +556,14 @@ ftu.encrypt_pdf(filepath=path, type="function")
 
 **3.4.2** Encrypting the pdf files with the different Password
 
-In the below code, we have specified the password within the function, hence the pdf file "new_File.pdf" will be enrypted with the password "Effcorp@11"
+In the below code, we have specified the password within the function, hence the pdf file "new_File.pdf" will be encrypted with the password you pass in
 
 ```
 from filetools import filetools_utilities as ftu
 
 path=r"F:\New Folder \MODULES\Important\ Pdf Files\new_File.pdf"
 
-ftu.encrypt_pdf(filepath=path, password="Effcorp@11", type="function")
+ftu.encrypt_pdf(filepath=path, password="<your-password>", type="function")
 ```
 
 
@@ -605,7 +605,7 @@ from filetools import filetools_utilities as ftu
 
 path=r"F:\New Folder \MODULES\Important\ Pdf Files\new_File_encrypted.pdf"
 
-ftu.decrypt_pdf(filepath=path, password="Finance@11", type="function")
+ftu.decrypt_pdf(filepath=path, password="<your-password>", type="function")
 ```
 
 This will save a new file in same folder without any password
